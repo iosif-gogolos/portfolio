@@ -437,6 +437,43 @@ body {
   border-bottom-color: var(--ink-primary);
 }
 
+.testimonial-carousel {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 2.5rem 0;
+  margin-top: 1.5rem;
+}
+.carousel-track { flex: 1; }
+.testimonial-card { display: none; animation: fadeIn 0.3s ease; }
+.testimonial-card.active { display: block; }
+.testimonial-card blockquote {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  font-style: italic;
+  margin: 0 0 1.5rem 0;
+}
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.testimonial-footer span { display: block; font-size: 0.875rem; color: #6b7280; }
+.company-logo { height: 32px; width: auto; object-fit: contain; }
+.carousel-btn {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+
 @media (max-width: 700px) {
   .top-nav {
     flex-direction: column;
