@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iosif Gogolos — Full Stack Software Engineer · UX/UI &amp; Design Systems</title>
+  <meta name="description" content="Portfolio von Iosif Gogolos — Full Stack Software Engineer, UX/UI Designer & Representative des Würth Design Systems WUX." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtiles Grainy-Paper-Overlay -->
+  <div class="paper-grain" aria-hidden="true">
+    <svg width="100%" height="100%">
+      <filter id="editorial-grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#editorial-grain)" />
+    </svg>
+  </div>
+
+  <div class="page-shell">
+    <!-- Top Navigation with Language Switcher -->
+    <nav class="top-nav">
+      <span class="nav-brand">IG // PORTFOLIO</span>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#work" data-i18n="nav_work">Projekte</a>
+          <a href="#experience" data-i18n="nav_exp">Erfahrung</a>
+          <a href="#capabilities" data-i18n="nav_cap">Kompetenzen</a>
+          <a href="#contact" data-i18n="nav_contact">Kontakt</a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="de">DE</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Editorial Header with Proportional Portrait -->
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="mono-label" data-i18n="hero_kicker">FREIBERG AM NECKAR · VERFÜGBAR FÜR AUSTAUSCH &amp; PROJEKTE</p>
+          <h1>Iosif Gogolos</h1>
+          <p class="hero-subtitle">Full Stack Software Engineer <span class="dot">&middot;</span> UX/UI, Design Systems &amp; Brand Alignment</p>
+          <p class="hero-summary" data-i18n="hero_summary">
+            Softwareentwickler (B.Sc.) und UX/UI Designer mit Fokus auf End-to-End-Webapplikationen (React, TypeScript, Python/Django), modulare Designsysteme und konzernweite Marken-Kohärenz. Als <strong>Representative des Würth Design Systems „WUX“</strong> verbinde ich technische Systemarchitektur mit strategischer Markenführung.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary" data-i18n="hero_cta_work">Ausgewählte Arbeiten</a>
+            <a href="mailto:iosif.gogolos@gmail.com" class="btn-secondary">iosif.gogolos@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <img src="portrait.jpg" alt="Iosif Gogolos" class="hero-portrait" />
+        </div>
+      </div>
+    </header>
+
+    <hr class="divider" />
+
+    <!-- Selected Work / Case Studies -->
+    <section id="work" class="section">
+      <div class="section-header">
+        <span class="mono-label" data-i18n="sec_work">01 // AUSGEWÄHLTE ARBEITEN &amp; CASE STUDIES</span>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Case 1: WUX & Brand Alignment -->
+        <article class="project-card">
+          <div>
+            <div class="project-meta">
+              <span class="mono-tag">DESIGN SYSTEM &amp; BRAND GOVERNANCE</span>
+              <span class="mono-year">2026</span>
+            </div>
+            <h3 data-i18n="case1_title">Würth Design System „WUX“ &amp; Marken-Kohärenz</h3>
+            <p data-i18n="case1_desc">
+              Representative des Würth Design Systems „WUX“ bei der Würth Industrie Service. Interdisziplinäre Zusammenarbeit mit dem Design-Team der Würth IT (Würth Online-Shop &amp; Mobile App) sowie dem leitenden UI/UX Expert und Markenbotschafter der Würth IT zur Ausrichtung der WIS-Produktlandschaft an der Würth Markenlinie.
+            </p>
+          </div>
+          <ul class="tag-list">
+            <li>WUX Design System</li>
+            <li>React &amp; TypeScript</li>
+            <li>MCP &amp; Claude Code</li>
+            <li>Brand Governance</li>
+          </ul>
+        </article>
+
+        <!-- Case 2: Run Analytics Web-App -->
+        <article class="project-card">
+          <div>
+            <div class="project-meta">
+              <span class="mono-tag">SPORT-TECH &amp; DATA VISUALIZATION</span>
+              <span class="mono-year">LIVE APP</span>
+            </div>
+            <h3>
+              <a href="https://iosif-gogolos.github.io/run-analytics-Web/" target="_blank" rel="noopener">
+                Run Analytics Web-App &nearr;
+              </a>
+            </h3>
+            <p data-i18n="case2_desc">
+              Multi-Source-Laufanalyse für Langstreckenläufe (&gt;18 km) und Track &amp; Field. Vergleicht Trainings- und Leistungsdaten von Polar, Apple Watch und HealthKit-CSV-Importen nebeneinander – inklusive Herzfrequenz-Zonen, Verlauf und eigenem Metrik-Vergleich.
+            </p>
+          </div>
+          <ul class="tag-list">
+            <li>JavaScript / Web</li>
+            <li>HealthKit CSV</li>
+            <li>Polar &amp; Apple Watch</li>
+            <li>Data UX</li>
+          </ul>
+        </article>
+
+        <!-- Case 3: PDR-Team Full-Stack & AI -->
+        <article class="project-card">
+          <div>
+            <div class="project-meta">
+              <span class="mono-tag">FULL-STACK &amp; AI WORKFLOWS</span>
+              <span class="mono-year">2023 – 2025</span>
+            </div>
+            <h3 data-i18n="case3_title">Echtzeit-Dashboards, Zeiterfassung &amp; KI-Agenten</h3>
+            <p data-i18n="case3_desc">
+              End-to-End-Entwicklung eines internen Zeiterfassungssystems mit Python, Django, CI/CD-Pipelines und A/B-Testing. Aufbau automatisierter API-Workflows über n8n-KI-Agenten und die OpenAI-API sowie Entwicklung eines performanten Metadaten-Editors in C++ (ImGui).
+            </p>
+          </div>
+          <ul class="tag-list">
+            <li>Python &amp; Django</li>
+            <li>n8n &amp; OpenAI-API</li>
+            <li>C++ (ImGui)</li>
+            <li>CI/CD</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <span class="mono-label" data-i18n="sec_exp">02 // PRAXISERFAHRUNG</span>
+      </div>
+
+      <div class="experience-list">
+        <div class="exp-item">
+          <div class="exp-top">
+            <div>
+              <span class="exp-company">Würth Industrie Service GmbH &amp; Co. KG</span>
+              <span class="exp-role" data-i18n="exp1_role">UX/UI Softwareentwickler &amp; Designer · Bad Mergentheim</span>
+            </div>
+            <span class="mono-date" data-i18n="exp1_date">SEIT 01/2026</span>
+          </div>
+          <p class="exp-desc" data-i18n="exp1_desc">
+            Representative des Würth Design Systems „WUX“; interdisziplinäre Zusammenarbeit mit dem Design-Team und dem leitenden UI/UX Expert &amp; Markenbotschafter der Würth IT zur Ausrichtung der WIS-Produktlandschaft an der Würth Markenlinie; Entwicklung responsiver Intralogistik- und SaaS-Webapplikationen mit React, TypeScript, MCP und Claude Code.
+          </p>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <div>
+              <span class="exp-company">PDR-Team GmbH</span>
+              <span class="exp-role" data-i18n="exp2_role">Softwareentwicklung &amp; Operations · Mutlangen</span>
+            </div>
+            <span class="mono-date">07/2023 – 10/2025</span>
+          </div>
+          <p class="exp-desc" data-i18n="exp2_desc">
+            Full-Stack-Entwicklung eines Zeiterfassungssystems (Python, Django, JavaScript, CI/CD, A/B-Testing), Echtzeit-Dashboards, Metadaten-Editor in C++ (ImGui) sowie automatisierte API-Workflows mit n8n-KI-Agenten und OpenAI-API.
+          </p>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <div>
+              <span class="exp-company">Smart7</span>
+              <span class="exp-role" data-i18n="exp3_role">UX-Design &amp; Projektmanagement · Stuttgart</span>
+            </div>
+            <span class="mono-date">04/2023 – 06/2023</span>
+          </div>
+          <p class="exp-desc" data-i18n="exp3_desc">
+            Entwicklung responsiver Web-Anwendungen und HMIs sowie Durchführung von Usability-Tests zur Optimierung digitaler Plattformen.
+          </p>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <div>
+              <span class="exp-company">Axel Springer National Media &amp; Tech</span>
+              <span class="exp-role">Talent Attraction Tech &amp; Product · Berlin</span>
+            </div>
+            <span class="mono-date">05/2022 – 03/2023</span>
+          </div>
+          <p class="exp-desc" data-i18n="exp4_desc">
+            Schnittstellenarbeit zwischen Tech-Recruiting, Product Management und Data Engineering in einem agilen Plattformumfeld.
+          </p>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <div>
+              <span class="exp-company">Spherity GmbH</span>
+              <span class="exp-role" data-i18n="exp5_role">Projektmanagement &amp; Produktkonzeption · Dortmund</span>
+            </div>
+            <span class="mono-date">07/2020 – 06/2021</span>
+          </div>
+          <p class="exp-desc" data-i18n="exp5_desc">
+            Konzeption digitaler Prozesse und Prototypen für ein E-Commerce-Zoll-Projekt (US-Heimatschutzministerium) inklusive Markt- und Wettbewerbsanalysen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 3-Column Footer Grid -->
+    <section id="capabilities" class="section">
+      <div class="three-col-grid">
+        <div class="col-block">
+          <span class="mono-label" data-i18n="col1_title">AUSBILDUNG</span>
+          <div class="mini-entry">
+            <h4 data-i18n="edu1_school">IU Internationale Hochschule</h4>
+            <p data-i18n="edu1_desc">B.Sc. Softwareentwicklung (Note: 2,0)<br />Python, Data Science &amp; KI</p>
+            <span class="mono-sub">08/2023 – 11/2025</span>
+          </div>
+          <div class="mini-entry">
+            <h4>TU Dortmund</h4>
+            <p data-i18n="edu2_desc">Wirtschaftswissenschaften<br />Innovationsmanagement &amp; E-Commerce</p>
+            <span class="mono-sub">10/2018 – 09/2023</span>
+          </div>
+        </div>
+
+        <div class="col-block">
+          <span class="mono-label" data-i18n="col2_title">ZERTIFIKATE &amp; FOKUS</span>
+          <div class="mini-entry">
+            <h4>Google UX-Design Certificate</h4>
+            <p data-i18n="cert1_desc">End-to-End-Produktkonzeption, Prototyping &amp; nutzerzentrierte Entwicklung</p>
+            <span class="mono-sub">01/2024 – 10/2025</span>
+          </div>
+          <div class="mini-entry">
+            <h4 data-i18n="sport_title">Ausdauer &amp; Performance</h4>
+            <p data-i18n="sport_desc">Langstreckenläufer (&gt;18 km) mit eigenem Datentracking-System</p>
+            <span class="mono-sub"><a href="https://iosif-gogolos.github.io/run-analytics-Web/" target="_blank" rel="noopener">iosif-gogolos.github.io/run-analytics-Web</a></span>
+          </div>
+        </div>
+
+        <div class="col-block">
+          <span class="mono-label" data-i18n="col3_title">KOMPETENZEN</span>
+          <div class="mini-entry">
+            <h4>Frontend, Design Systems &amp; Brand</h4>
+            <p>React, TypeScript, JavaScript, HTML5/CSS3, Figma, WUX Design System, Brand Governance</p>
+          </div>
+          <div class="mini-entry">
+            <h4>Backend, APIs &amp; AI</h4>
+            <p>Python, Django, Node.js, REST, CI/CD, OpenAI-API, MCP, Claude Code, n8n, C#/.NET</p>
+          </div>
+          <div class="mini-entry">
+            <h4 data-i18n="lang_title">Sprachen</h4>
+            <p data-i18n="lang_desc">Deutsch &amp; Griechisch (Muttersprache), Englisch (verhandlungssicher), Italienisch (gut)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="footer">
+      <div class="footer-left">
+        <span class="mono-label" data-i18n="footer_label">KONTAKT</span>
+        <p class="footer-cta" data-i18n="footer_cta">Lass uns über Produktarchitektur, Designsysteme oder Full-Stack-Projekte sprechen.</p>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:iosif.gogolos@gmail.com">iosif.gogolos@gmail.com</a>
+        <span>0172 4022376</span>
+        <a href="https://iosif-gogolos.github.io/run-analytics-Web/" target="_blank" rel="noopener">Run Analytics Web &nearr;</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const translations = {
+      de: {
+        nav_work: "Projekte",
+        nav_exp: "Erfahrung",
+        nav_cap: "Kompetenzen",
+        nav_contact: "Kontakt",
+        hero_kicker: "FREIBERG AM NECKAR · VERFÜGBAR FÜR AUSTAUSCH & PROJEKTE",
+        hero_summary: 'Softwareentwickler (B.Sc.) und UX/UI Designer mit Fokus auf End-to-End-Webapplikationen (React, TypeScript, Python/Django), modulare Designsysteme und konzernweite Marken-Kohärenz. Als <strong>Representative des Würth Design Systems „WUX“</strong> verbinde ich technische Systemarchitektur mit strategischer Markenführung.',
+        hero_cta_work: "Ausgewählte Arbeiten",
+        sec_work: "01 // AUSGEWÄHLTE ARBEITEN & CASE STUDIES",
+        case1_title: "Würth Design System „WUX“ & Marken-Kohärenz",
+        case1_desc: "Representative des Würth Design Systems „WUX“ bei der Würth Industrie Service. Interdisziplinäre Zusammenarbeit mit dem Design-Team der Würth IT (Würth Online-Shop & Mobile App) sowie dem leitenden UI/UX Expert und Markenbotschafter der Würth IT zur Ausrichtung der WIS-Produktlandschaft an der Würth Markenlinie.",
+        case2_desc: "Multi-Source-Laufanalyse für Langstreckenläufe (>18 km) und Track & Field. Vergleicht Trainings- und Leistungsdaten von Polar, Apple Watch und HealthKit-CSV-Importen nebeneinander – inklusive Herzfrequenz-Zonen, Verlauf und eigenem Metrik-Vergleich.",
+        case3_title: "Echtzeit-Dashboards, Zeiterfassung & KI-Agenten",
+        case3_desc: "End-to-End-Entwicklung eines internen Zeiterfassungssystems mit Python, Django, CI/CD-Pipelines und A/B-Testing. Aufbau automatisierter API-Workflows über n8n-KI-Agenten und die OpenAI-API sowie Entwicklung eines performanten Metadaten-Editors in C++ (ImGui).",
+        sec_exp: "02 // PRAXISERFAHRUNG",
+        exp1_role: "UX/UI Softwareentwickler & Designer · Bad Mergentheim",
+        exp1_date: "SEIT 01/2026",
+        exp1_desc: "Representative des Würth Design Systems „WUX“; interdisziplinäre Zusammenarbeit mit dem Design-Team und dem leitenden UI/UX Expert & Markenbotschafter der Würth IT zur Ausrichtung der WIS-Produktlandschaft an der Würth Markenlinie; Entwicklung responsiver Intralogistik- und SaaS-Webapplikationen mit React, TypeScript, MCP und Claude Code.",
+        exp2_role: "Softwareentwicklung & Operations · Mutlangen",
+        exp2_desc: "Full-Stack-Entwicklung eines Zeiterfassungssystems (Python, Django, JavaScript, CI/CD, A/B-Testing), Echtzeit-Dashboards, Metadaten-Editor in C++ (ImGui) sowie automatisierte API-Workflows mit n8n-KI-Agenten und OpenAI-API.",
+        exp3_role: "UX-Design & Projektmanagement · Stuttgart",
+        exp3_desc: "Entwicklung responsiver Web-Anwendungen und HMIs sowie Durchführung von Usability-Tests zur Optimierung digitaler Plattformen.",
+        exp4_desc: "Schnittstellenarbeit zwischen Tech-Recruiting, Product Management und Data Engineering in einem agilen Plattformumfeld.",
+        exp5_role: "Projektmanagement & Produktkonzeption · Dortmund",
+        exp5_desc: "Konzeption digitaler Prozesse und Prototypen für ein E-Commerce-Zoll-Projekt (US-Heimatschutzministerium) inklusive Markt- und Wettbewerbsanalysen.",
+        col1_title: "AUSBILDUNG",
+        edu1_school: "IU Internationale Hochschule",
+        edu1_desc: "B.Sc. Softwareentwicklung (Note: 2,0)<br />Python, Data Science & KI",
+        edu2_desc: "Wirtschaftswissenschaften<br />Innovationsmanagement & E-Commerce",
+        col2_title: "ZERTIFIKATE & FOKUS",
+        cert1_desc: "End-to-End-Produktkonzeption, Prototyping & nutzerzentrierte Entwicklung",
+        sport_title: "Ausdauer & Performance",
+        sport_desc: "Langstreckenläufer (>18 km) mit eigenem Datentracking-System",
+        col3_title: "KOMPETENZEN",
+        lang_title: "Sprachen",
+        lang_desc: "Deutsch & Griechisch (Muttersprache), Englisch (verhandlungssicher), Italienisch (gut)",
+        footer_label: "KONTAKT",
+        footer_cta: "Lass uns über Produktarchitektur, Designsysteme oder Full-Stack-Projekte sprechen."
+      },
+      en: {
+        nav_work: "Work",
+        nav_exp: "Experience",
+        nav_cap: "Capabilities",
+        nav_contact: "Contact",
+        hero_kicker: "FREIBERG AM NECKAR, GERMANY · OPEN TO CONNECT & COLLABORATE",
+        hero_summary: 'Software Engineer (B.Sc.) and UX/UI Designer focused on end-to-end web applications (React, TypeScript, Python/Django), modular design systems, and enterprise brand coherence. As <strong>Representative of the Würth Design System “WUX”</strong>, I bridge technical system architecture with corporate brand strategy.',
+        hero_cta_work: "Selected Work",
+        sec_work: "01 // SELECTED WORK & CASE STUDIES",
+        case1_title: "Würth Design System “WUX” & Brand Alignment",
+        case1_desc: "Representative of the Würth Design System “WUX” at Würth Industrie Service. Cross-functional collaboration with the Würth IT Design Team (responsible for the Würth Online Shop & Mobile App) and Würth IT’s Lead UI/UX Expert & Brand Ambassador to align the WIS digital product landscape with the overarching Würth brand line.",
+        case2_desc: "Multi-source running analytics web app for long-distance runs (>18 km) and Track & Field. Compares training and performance metrics from Polar, Apple Watch, and HealthKit CSV imports side by side—featuring heart-rate zones, trends, and custom metric comparisons.",
+        case3_title: "Real-Time Dashboards, Time Tracking & AI Agents",
+        case3_desc: "End-to-end development of an internal time-tracking platform using Python, Django, CI/CD pipelines, and A/B testing. Built automated API workflows powered by n8n AI agents and the OpenAI API, plus a high-performance metadata editor in C++ (ImGui).",
+        sec_exp: "02 // EXPERIENCE",
+        exp1_role: "UX/UI Software Engineer & Designer · Bad Mergentheim",
+        exp1_date: "SINCE 01/2026",
+        exp1_desc: "Representative of the Würth Design System “WUX”; interdisciplinary collaboration with the Würth IT Design Team and Lead UI/UX Expert & Brand Ambassador to align the WIS product suite with the corporate Würth brand; building responsive intralogistics and SaaS web apps with React, TypeScript, MCP, and Claude Code.",
+        exp2_role: "Software Engineering & Operations · Mutlangen",
+        exp2_desc: "Full-stack development of an internal time-tracking system (Python, Django, JavaScript, CI/CD, A/B testing), real-time dashboards, C++ (ImGui) metadata editor, and automated API workflows using n8n AI agents and the OpenAI API.",
+        exp3_role: "UX Design & Project Management · Stuttgart",
+        exp3_desc: "Developed responsive web applications and HMIs and conducted usability tests to optimize digital user flows.",
+        exp4_desc: "Cross-functional interface between Tech Recruiting, Product Management, and Data Engineering in an agile platform environment.",
+        exp5_role: "Project Management & Product Conception · Dortmund",
+        exp5_desc: "Designed digital processes and prototypes for an e-commerce customs project (U.S. Department of Homeland Security), including market and competitive analyses.",
+        col1_title: "EDUCATION",
+        edu1_school: "IU International University",
+        edu1_desc: "B.Sc. Software Engineering (Grade: 2.0)<br />Python, Data Science & AI",
+        edu2_desc: "Economics & Business Administration<br />Innovation Management & E-Commerce",
+        col2_title: "CERTIFICATIONS & FOCUS",
+        cert1_desc: "End-to-end product conception, prototyping & user-centered development",
+        sport_title: "Endurance & Performance",
+        sport_desc: "Distance runner (>18 km) building custom performance data-tracking tools",
+        col3_title: "CAPABILITIES",
+        lang_title: "Languages",
+        lang_desc: "German & Greek (Native), English (Full Professional), Italian (Conversational)",
+        footer_label: "CONTACT",
+        footer_cta: "Let’s talk about product architecture, design systems, or full-stack engineering."
+      }
+    };
+
+    const buttons = document.querySelectorAll(".lang-btn");
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      buttons.forEach(btn => btn.classList.toggle("active", btn.dataset.lang === lang));
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (translations[lang] && translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+      localStorage.setItem("ig_portfolio_lang", lang);
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+    });
+
+    const savedLang = localStorage.getItem("ig_portfolio_lang");
+    if (savedLang && translations[savedLang]) {
+      setLanguage(savedLang);
+    }
+  </script>
+</body>
+</html>
